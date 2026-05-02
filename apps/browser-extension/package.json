@@ -54,7 +54,7 @@
     "react-dom": "19.1.0",
     "stream-browserify": "3.0.0",
     "tweetnacl": "1.0.3",
-    "uuid": "10.0.0",
+    "uuid": "14.0.0",
     "viem": "2.37.2",
     "vm-browserify": "1.1.2",
     "wagmi": "2.16.9",
